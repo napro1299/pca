@@ -22,6 +22,8 @@ world. Movement, reproduction, and existing all require energy. A cell dies when
 - consume a food cell
 - move
 
+Organisms have a view distance that allows them to move towards food. The bigger the view distance the higher likelihood it is to find food.
+
 ## Build
 Configure with:
 ```

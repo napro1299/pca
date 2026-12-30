@@ -12,6 +12,7 @@ typedef struct {
     uint32_t *pixels;
     uint32_t grid_w, grid_h;
     uint64_t tick_interval_ms;
+    uint64_t curr_tick;
 } SimulationState;
 
 typedef struct {

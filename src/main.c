@@ -90,6 +90,7 @@ int main(int argc, char* argv[])
 
         bool stepped = false;
         while (accumulator >= sim->tick_interval_ms) {
+            sim->curr_tick = now;
             def->update(sim, now);
             accumulator -= sim->tick_interval_ms;
             stepped = true;
