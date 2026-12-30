@@ -6,6 +6,8 @@ can be used to model things like forest fires and other real world phenomena.
 
 In my simulation, my rulesets are based on forces, which mirror real Newtonian forces only they are probabilities. E.g. a cell with force vector (1.0, 0.0) has a 100% chance to move right. This makes creating rules trivial. 
 
+Made with SDL3.
+
 ### Magnet World
 2 types of cells, non-magnetic and magnetic. non-magnetic simply wander and aren't affected by external forces. Magnetic cells have 8 neighboring slots to be either attracted or repeled if there is a cell there. 
 
